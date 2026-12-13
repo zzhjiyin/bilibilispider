@@ -1,0 +1,16 @@
+# 隐私信息
+.env
+.env.*
+!.env.example
+
+# 运行产生的文件
+logs/
+__pycache__/
+*.pyc
+.chrome-bili-profile/
+
+# 编辑器
+.vscode/
+.idea/
+
+*.json
